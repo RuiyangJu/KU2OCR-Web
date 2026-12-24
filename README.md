@@ -1,5 +1,5 @@
 # KU²OCR-Web
-Web interface for **KU²OCR** (*Efficient OCR for Japanese Historical Books*).
+Web interface for [**KU²OCR**](https://github.com/RuiyangJu/KU2OCR) (*Efficient OCR for Japanese Historical Books*).
 <p align="left">
   <img src="images/web.png" width="640" alt="KU²OCR-Web">
 </p>
