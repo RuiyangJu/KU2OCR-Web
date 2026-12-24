@@ -27,4 +27,10 @@ cd KU2-OCR-Web
 ## Citation
 If you find our paper useful in your research, please consider citing:
 ```
+  @article{ju2026ku2ocr,
+    title={{KU$^{2}$OCR}: Efficient OCR for Japanese Historical Books},
+    author={Ju, Rui-Yang and Kameko, Hirotaka and Hashimoto, Kazuma and Yamashita, Kohei and Mori, Shinsuke},
+    journal={arXiv preprint arXiv:2612.39435},
+    year={2026}
+  }
 ```
