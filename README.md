@@ -14,7 +14,7 @@ pip install -r requirements.txt
 ```
 
 ## Model Weights
-Download the pretrained models from the **Releases** page and extract them into the `KU2-OCR-Web` directory.
+Download the pretrained models from the [**Releases**](https://github.com/RuiyangJu/KU2OCR-Web/releases/tag/models) page and extract them into the `KU2-OCR-Web` directory.
 
 ## Usage
 Navigate to the project directory and start the web application:
